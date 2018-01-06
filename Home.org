@@ -1,9 +1,9 @@
 Welcome to the playground wiki!
 
 Some knowledges about JSON Web Tokens (JWT) and User Authentication:
-1. Auth0 (3th party): https://auth0.com/blog/authentication-in-golang/
-2. Okta (3th party): https://developer.okta.com
+1. Auth0 (3th party): [[https://auth0.com/blog/authentication-in-golang/][https://auth0.com/blog/authentication-in-golang/]]
+2. Okta (3th party): [[https://developer.okta.com][https://developer.okta.com]]
 3. By your own:
-     1. Session management: https://github.com/gorilla/sessions
-     2. Session store: https://github.com/srinathgs/mysqlstore
-     3. JSON Web Tokens (JWT): https://github.com/dgrijalva/jwt-go
+     1. Session management: [[https://github.com/gorilla/sessions][https://github.com/gorilla/sessions]]
+     2. Session store: [[https://github.com/srinathgs/mysqlstore][https://github.com/srinathgs/mysqlstore]]
+     3. JSON Web Tokens (JWT): [[https://github.com/dgrijalva/jwt-go][https://github.com/dgrijalva/jwt-go]]
